@@ -1,0 +1,29 @@
+# Environment variables & secrets (NEVER commit .env!)
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Local vector database storage
+.chroma/
+chroma_db/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Uploaded or temporary PDFs
+uploads/
+*.pdf
