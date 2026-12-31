@@ -11,7 +11,7 @@ from google.genai import types
 
 from src.vector_store import SearchResult
 
-DEFAULT_GEMINI_MODEL = "gemini-2.5-flash"
+DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite"
 NOT_FOUND_MESSAGE = "not found in the document"
 DEFAULT_MIN_SCORE = 0.20
 
@@ -118,7 +118,7 @@ def answer_question(
         question: The user's question.
         results: Retrieved SearchResult chunks from VectorStore.search().
         api_key: Optional explicit API key (defaults to GEMINI_API_KEY in .env).
-        model_name: Optional Gemini model name (defaults to GEMINI_MODEL or gemini-2.5-flash).
+        model_name: Optional Gemini model name (defaults to GEMINI_MODEL or gemini-3.5-flash-lite).
         min_score: Minimum similarity score required before calling the LLM.
         client: Optional pre-built genai.Client (used for reuse or testing).
 

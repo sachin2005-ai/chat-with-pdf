@@ -8,7 +8,7 @@ A Python RAG (Retrieval-Augmented Generation) app that lets you upload a PDF, as
 - **PDF parsing**: `pypdf`
 - **Local embeddings**: `sentence-transformers` (`all-MiniLM-L6-v2`)
 - **Vector search**: ChromaDB
-- **LLM**: Gemini API (`google-genai`, default `gemini-2.5-flash`)
+- **LLM**: Gemini API (`google-genai`, default `gemini-3.5-flash-lite`)
 
 ## Project Structure
 
@@ -59,7 +59,7 @@ A Python RAG (Retrieval-Augmented Generation) app that lets you upload a PDF, as
    GEMINI_API_KEY=your_real_key_here
    ```
 
-   Optionally, set `GEMINI_MODEL` in `.env` to use a different Gemini model (defaults to `gemini-2.5-flash`).
+   Optionally, set `GEMINI_MODEL` in `.env` to use a different Gemini model (defaults to `gemini-3.5-flash-lite`).
 
    > **Security note:** `.env` is listed in `.gitignore` and should never be committed or shared.
 
