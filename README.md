@@ -2,6 +2,10 @@
 
 A Python RAG (Retrieval-Augmented Generation) app that lets you upload a PDF, ask questions in a chat interface, get answers with **page numbers**, and respond with **`not found in the document`** when the answer isn't in the PDF.
 
+## Demo
+
+![Chat with Your PDF Demo](docs/demo.jpg)
+
 ## Stack
 
 - **UI**: Streamlit
@@ -21,6 +25,8 @@ A Python RAG (Retrieval-Augmented Generation) app that lets you upload a PDF, as
 │   ├── chunker.py            # Split pages into overlapping chunks with metadata
 │   ├── vector_store.py       # Local embeddings + ChromaDB similarity search
 │   └── llm.py                # Grounded Gemini answers with page citations
+├── docs/
+│   └── demo.jpg              # Demo screenshot
 ├── tests/
 │   ├── test_pdf_loader.py
 │   ├── test_chunker.py
